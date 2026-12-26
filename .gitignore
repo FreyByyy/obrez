@@ -1,0 +1,12 @@
+# Сборка
+bin/
+obj/
+/app/
+/dist/
+
+# Личное: заметки и наброски
+/.claude/
+/design/
+
+.vs/
+*.user
